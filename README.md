@@ -4,7 +4,7 @@ A browser workbench for scheduling research. You build a scheduling problem, run
 
 **Live:** [schedulekin.com](https://schedulekin.com/)
 
-It's built on [`lekinpy`](https://github.com/mpinedo170/Lekin_Python), the Python library for the LEKIN scheduling system, which I wrote as a research assistant with Prof. Michael Pinedo at NYU Stern.
+LEKIN is Prof. Michael Pinedo's scheduling system (NYU Stern). As his research assistant, I built this web workbench and [`lekinpy`](https://github.com/mpinedo170/Lekin_Python), the Python library it runs on, which lives in his official repository.
 
 ## What it does
 
